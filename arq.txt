@@ -1,3 +1,10 @@
 oi
 
+<<<<<<< HEAD
 tudo bem? 
+=======
+agora estamos na branch nova 
+
+- git checkout -b dev: adiciona nova branch e entra nela
+- git branch: mostra todas as branchs e em verde indica em qual você está
+>>>>>>> dev
