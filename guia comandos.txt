@@ -1,0 +1,13 @@
+> git remote add origin https://github.com/bianca-msilva/Introducao-git.git   (add repositório remoto no git)
+> git branch -M main (colocar como main)
+> git push -u origin main (empurrar o que tem na máquina git para o repositório online)
+> git config --global user.email "you@example.com"
+> git config --global user.name "Your Name"
+	Últimos dois para poder fazer alterações
+> git status: da o status do arquivo
+
+> alterar o arquivo na pasta e não no git nem no github precisará de posterior commit 
+	- verificar isso pelo -git status
+	- git add .
+	- git commit -m "descrição"
+	- git push -u origin main
